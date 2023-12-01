@@ -41,4 +41,5 @@ Below is a table summarizing the functions provided by this module.
 | `New-TSProgressUI`            | No              | Yes         | 1.0.0      | 1.0.0                    |
 | `Remove-TSenvironment`        | No              | No          | 1.0.0      | 1.0.0                    |
 | `Remove-TSProgressUI`         | No              | Yes         | 1.0.0      | 1.0.0                    |
+
 [functions]: Functions
