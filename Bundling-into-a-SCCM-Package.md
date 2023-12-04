@@ -17,12 +17,11 @@ This is the recommended procedure for adding this module into an SCCM package. Y
 
 # Using the Module
 
-## All Functions
-Call them as needed from a PowerShell script file. We will assume this lives in the root of your SCCM package.
+Call functions as needed from a PowerShell script file. We will assume this lives in the root of your SCCM package. Then follow the instructions in the appropriate section below.
+
+You can determine if the function you are using is marked as interactive in that function's help or in [the _Functions_ page in this wiki](Functions). Don't mix calls to interactive and non-interactive functions in the same script file.
 
 ## Interactive Functions
-Instructions in this section apply to any functions that are marked as interactive in that functions help or in [the _Functions_ page in this wiki](Functions).
-
 1. You will need the ServiceUI executable or some other executable that can run `powershell.exe` interactively in your package or in the path in your boot media. Doing this is outside the scope of this documentation. A quick web search should come up with instructions. Here, we will assume ServiceUI has been put into the root of your package as `ServiceUI.exe`.
 2. Add a _Run Command Line_ step to your task sequence, giving it an appropriate name and description.
 3. Determine the path to `powershell.exe` in your boot media:
@@ -34,8 +33,6 @@ Instructions in this section apply to any functions that are marked as interacti
 5. Make any other modifications you need.
 
 ## Non-Interactive Functions
-Instructions in this section apply to any functions that are **_not_** marked as interactive in that functions help or in [the _Functions_ page in this wiki](Functions).
-
 1. Add a _Run PowerShell Script_ step to your task sequence, giving it an appropriate name and description.
 2. Pick _Select a package with a PowerShell script_, and use the [Browse] button to browse to your package.
 3. For _Script Name_, enter the name of your script.
