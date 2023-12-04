@@ -27,7 +27,7 @@ If you followed the instructions above for adding the module to your package, to
 # Using the Module
 
 ## All Functions
-1. Determine if the function(s) you are using is/are interactive in that function's help or in [the _Functions Reference_ page in this wiki](Function%20Reference). Don't mix calls to interactive and non-interactive functions in the same script file.
+1. Determine if the function(s) you are using is/are interactive in that function's help or in [the _Function Reference_ page in this wiki](Function%20Reference). Don't mix calls to interactive and non-interactive functions in the same script file.
 2. Import the module before you call any of its functions. If you set things up as recommended above, you can use this line of code: `Import-Module -Name "$PSScriptRoot\Git\posh-sccmtools\SCCMTSTools"`
 3. Call functions as needed from a PowerShell script file. We will assume this lives in the root of your SCCM package. Then follow the instructions in the appropriate section below.
 
