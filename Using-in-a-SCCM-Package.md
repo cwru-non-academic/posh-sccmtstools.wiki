@@ -1,25 +1,27 @@
 # Adding the Module
 
-This is the recommended procedure for adding this module into an SCCM package. You may modify it according to your needs.
+This is one way for adding this module into an SCCM package. You may modify it according to your needs, or do something else. You do you.
 
-1. Create a directory inside your package to hold this and other PowerShell modules you may want to use. Lets call this `Modules`. If you already have such a directory, you obviously can skip this step and use that directory.
-2. Create a subdirectory inside of `Modules` to hold this module. Lets call it `SCCMTSTools`, so we have 'Modules\SCCMTSTools`. Having each PowerShell module in its own subdirectory prevents documentation files from different modules from overwriting each other.
-3. Download the release of SCCMTSTools you want to use into `Modules\SCCMTSTools`. This can be down in multiple ways, but we will use the `git` command here. This assumes you already have `git` installed and in your path.
+1. Create a directory inside your package to hold this and other Git projects you may want to use. Lets call this `Git`. If you already have such a directory, you obviously can skip this step and use that directory.
+2. Install Git on the computer you will be using to edit your package, and add the `git` executable to your path. Details on how to do this are beyond the scope of this article.
+3. Use Git to download this repository:
    1. Open a command shell (such as _Terminal_, _Command Prompt_, or _PowerShell_).
-   2. Change into the `Modules\SCCMTSTools` directory.
+   2. Change into the `Git` directory.
    3. Pull down the latest version of SCCMTSTools with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`.
 4. Your directory structure should look like:
-   * `Modules`
-     * `SCCMTSTools`
+   * `Git`
+     * `posh-sccmtstools`
        * `SCCMTSTools`
          * `1.0.0`
            * `Functions`
 
 # Using the Module
 
-Call functions as needed from a PowerShell script file. We will assume this lives in the root of your SCCM package. Then follow the instructions in the appropriate section below.
-
-You can determine if the function you are using is marked as interactive in that function's help or in [the _Functions_ page in this wiki](Functions). Don't mix calls to interactive and non-interactive functions in the same script file.
+## All Functions
+1. Determine if the function(s) you are using is/are interactive in that function's help or in [the _Functions_ page in this wiki](Functions). Don't mix calls to interactive and non-interactive functions in the same script file.
+2. Import the SCCMTSTools module before you call any of its functions. If you set things up as recommended above, you can use the following line of code:
+   * `Import-Module -Name "$PSScriptRoot\Git\posh-sccmtools\SCCMTSTools"`
+3. Call functions as needed from a PowerShell script file. We will assume this lives in the root of your SCCM package. Then follow the instructions in the appropriate section below.
 
 ## Interactive Functions
 1. You will need the ServiceUI executable or some other executable that can run `powershell.exe` interactively in your package or in the path in your boot media. Doing this is outside the scope of this documentation. A quick web search should come up with instructions. Here, we will assume ServiceUI has been put into the root of your package as `ServiceUI.exe`.
