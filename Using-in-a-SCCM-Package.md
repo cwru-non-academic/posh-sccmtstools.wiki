@@ -14,6 +14,7 @@ This is one way for adding this module into an SCCM package. You may modify it a
        * `SCCMTSTools`
          * `1.0.0`
            * `Functions`
+5. Remember to redistribute your package to your distribution points at some point after adding this module.
 
 # Updating the Module
 
@@ -21,6 +22,7 @@ If you followed the instructions above for adding the module to your package, to
 1. Open a command shell (such as _Terminal_, _Command Prompt_, or _PowerShell_).
 2. Change into the `Git` directory.
 3. Update the module with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`
+4. Remember to redistribute your package to your distribution points at some point after updating this module.
 
 # Using the Module
 
