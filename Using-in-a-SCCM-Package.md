@@ -7,7 +7,7 @@ This is one way for adding this module into an SCCM package. You may modify it a
 3. Use Git to download this repository:
    1. Open a command shell (such as _Terminal_, _Command Prompt_, or _PowerShell_).
    2. Change into the `Git` directory.
-   3. Pull down the latest version of SCCMTSTools with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`
+   3. Pull down the latest version of the module with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`
 4. Your directory structure should look like:
    * `Git`
      * `posh-sccmtstools`
@@ -15,11 +15,18 @@ This is one way for adding this module into an SCCM package. You may modify it a
          * `1.0.0`
            * `Functions`
 
+# Updating the Module
+
+If you followed the instructions above for adding the module to your package, to update the module:
+1. Open a command shell (such as _Terminal_, _Command Prompt_, or _PowerShell_).
+2. Change into the `Git` directory.
+3. Update the module with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`
+
 # Using the Module
 
 ## All Functions
 1. Determine if the function(s) you are using is/are interactive in that function's help or in [the _Functions_ page in this wiki](Functions). Don't mix calls to interactive and non-interactive functions in the same script file.
-2. Import the SCCMTSTools module before you call any of its functions. If you set things up as recommended above, you can use this line of code: `Import-Module -Name "$PSScriptRoot\Git\posh-sccmtools\SCCMTSTools"`
+2. Import the module before you call any of its functions. If you set things up as recommended above, you can use this line of code: `Import-Module -Name "$PSScriptRoot\Git\posh-sccmtools\SCCMTSTools"`
 3. Call functions as needed from a PowerShell script file. We will assume this lives in the root of your SCCM package. Then follow the instructions in the appropriate section below.
 
 ## Interactive Functions
