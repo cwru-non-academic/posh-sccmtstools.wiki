@@ -13,3 +13,10 @@ This is the recommended procedure for adding this module into an SCCM package. Y
        * `SCCMTSTools`
          * `1.0.0`
            * `Functions`
+
+# Using the Module
+## Interactive Functions
+Instructions in this section apply to any functions that are marked as interactive in that functions help or in [the _Functions_ page in this wiki](Functions).
+
+## Non-Interactive Functions
+Instructions in this section apply to any functions that are **_not_** marked as interactive in that functions help or in [the _Functions_ page in this wiki](Functions).
