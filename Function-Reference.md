@@ -21,6 +21,7 @@ Below is a table summarizing the functions provided by this module.
 | `Install-Theme`               | Yes             | No          | 1.0.0      | 1.0.0                    |
 | `Mount-RegistryKey`           | Yes             | No          | 1.0.0      | 1.0.0                    |
 | `Remove-Apps`                 | Yes             | No          | 1.0.0      | 1.0.0                    |
+| `Remove-FileOrDirectory`      | Yes             | No          | 1.1.0      | 1.1.0                    |
 | `Remove-TSVariable`           | Yes             | No          | 1.0.0      | 1.0.0                    |
 | `Set-DesktopIconState`        | Yes             | No          | 1.0.0      | 1.0.0                    |
 | `Set-OSDCursorState`          | Yes             | No          | 1.0.0      | 1.0.0                    |
