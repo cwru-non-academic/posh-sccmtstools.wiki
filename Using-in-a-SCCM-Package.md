@@ -19,10 +19,11 @@ This is one way for adding this module into an SCCM package. You may modify it a
 # Updating the Module
 
 If you followed the instructions above for adding the module to your package, to update the module:
-1. Open a command shell (such as _Terminal_, _Command Prompt_, or _PowerShell_).
-2. Change into the `Git` directory.
-3. Update the module with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`
-4. Remember to redistribute your package to your distribution points at some point after updating this module.
+1. Delete the existing `posh-sccmtstools` directory (Git doesn't seem to like cloning over an old copy of the repository).
+2. Open a command shell (such as _Terminal_, _Command Prompt_, or _PowerShell_).
+3. Change into the `Git` directory.
+4. Update the module with the following command: `git clone https://github.com/cwru-non-academic/posh-sccmtstools.git`
+5. Remember to redistribute your package to your distribution points at some point after updating this module.
 
 # Using the Module
 
