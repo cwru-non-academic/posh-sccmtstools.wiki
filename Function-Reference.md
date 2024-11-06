@@ -31,6 +31,7 @@ Below is a table summarizing the functions provided by this module.
 | `Set-TaskbarSearchIconState`  | Yes             | No          | 1.0.0      | 1.0.0                    |
 | `Set-TSVariable`              | Yes             | No          | 1.0.0      | 1.0.0                    |
 | `Set-UACState`                | Yes             | No          | 1.0.0      | 1.0.0                    |
+| `Set-USBPowerManagementState` | Yes             | No          | 1.3.0      | 1.3.0                    |
 | `Show-ImagingErrorBox`        | Yes             | Yes         | 1.2.0      | 1.2.0                    |
 | `Show-InputBox`               | Yes             | Yes         | 1.0.0      | 1.0.0                    |
 | `Show-MessageBox`             | Yes             | Yes         | 1.0.0      | 1.0.0                    |
